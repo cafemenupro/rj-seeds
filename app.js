@@ -116,6 +116,7 @@ function App(){
   const [selectedProduct,setSelectedProduct]=useState(null);
   const [soundOn,setSoundOn]=useState(false);
   const heroVideo=useRef(null);
+  const heroVideoFill=useRef(null);
   const heroAudio=useRef(null);
   const productDialog=useRef(null);
   const t=translations[lang];
@@ -127,6 +128,13 @@ function App(){
     if(selectedProduct!==null&&!dialog.open)dialog.showModal();
     else if(selectedProduct===null&&dialog.open)dialog.close();
   },[selectedProduct]);
+
+  function syncHeroVideoFill(){
+    const video=heroVideo.current;
+    const fill=heroVideoFill.current;
+    if(!video||!fill||video.readyState<1||fill.readyState<1)return;
+    if(Math.abs(video.currentTime-fill.currentTime)>.2)fill.currentTime=video.currentTime;
+  }
 
   function toggleHeroSound(){
     const video=heroVideo.current;
@@ -208,7 +216,10 @@ function App(){
 
     <main>
       <section className="hero" id="home">
-        <video className="hero-video" ref={heroVideo} muted autoPlay loop playsInline preload="metadata">
+        <video className="hero-video-fill" ref={heroVideoFill} muted autoPlay loop playsInline preload="metadata" aria-hidden="true" onLoadedMetadata={syncHeroVideoFill}>
+          <source src="vidio/hero-side-fill.mp4" type="video/mp4"/>
+        </video>
+        <video className="hero-video" ref={heroVideo} muted autoPlay loop playsInline preload="metadata" onLoadedMetadata={syncHeroVideoFill} onPlay={syncHeroVideoFill} onTimeUpdate={syncHeroVideoFill}>
           <source src="vidio/BALAJI%20751%20changes%20115%20to%20120.mp4" type="video/mp4"/>
           Your browser does not support the video element.
         </video>
