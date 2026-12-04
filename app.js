@@ -118,7 +118,6 @@ function App(){
   const [headerScrolled,setHeaderScrolled]=useState(false);
   const [mobileVideo,setMobileVideo]=useState(()=>window.matchMedia("(max-width: 950px)").matches);
   const heroVideo=useRef(null);
-  const heroAudio=useRef(null);
   const productDialog=useRef(null);
   const t=translations[lang];
   const WA_NUMBER="917030898000";
@@ -153,31 +152,9 @@ function App(){
 
   function toggleHeroSound(){
     const video=heroVideo.current;
-    const audio=heroAudio.current;
-    if(!video||!audio)return;
-    if(soundOn){
-      audio.pause();
-      setSoundOn(false);
-      return;
-    }
-    try{
-      const syncAudio=()=>{
-        if(Number.isFinite(audio.duration)&&audio.duration>0)audio.currentTime=video.currentTime%audio.duration;
-      };
-      if(audio.readyState>=1)syncAudio();
-      else audio.addEventListener("loadedmetadata",syncAudio,{once:true});
-      audio.volume=1;
-      setSoundOn(true);
-      audio.play().catch(error=>{
-        setSoundOn(false);
-        console.error("Unable to start the hero audio track.",error);
-        notify(t.soundError);
-      });
-    }catch(error){
-      setSoundOn(false);
-      console.error("Unable to start the hero audio track.",error);
-      notify(t.soundError);
-    }
+    if(!video)return;
+    video.muted=soundOn;
+    setSoundOn(!soundOn);
   }
   function notify(msg){setToast(msg);setTimeout(()=>setToast(""),2800)}
   function waOpen(text){
@@ -231,10 +208,9 @@ function App(){
 
     <main>
       <section className="hero" id="home">
-        <video className="hero-video" key={mobileVideo?"mobile":"desktop"} ref={heroVideo} src={mobileVideo?"vidio/BALAJI-751-mobile.mp4":"vidio/BALAJI%20751%20changes%20115%20to%20120.mp4"} muted autoPlay loop playsInline preload="metadata">
+        <video className="hero-video" key={mobileVideo?"mobile":"desktop"} ref={heroVideo} src={mobileVideo?"vidio/BALAJI-751-mobile.mp4":"vidio/BALAJI-751-desktop.mp4"} muted={!soundOn} autoPlay loop playsInline preload="metadata">
           Your browser does not support the video element.
         </video>
-        <audio className="hero-audio" ref={heroAudio} src="vidio/hero-audio.mp3" preload="auto" loop aria-hidden="true"/>
         <button className="video-toggle" type="button" onClick={toggleHeroSound} aria-label={soundOn?t.soundOff:t.soundOn} title={soundOn?t.soundOff:t.soundOn}>
           {soundOn?"🔊":"🔇"}
         </button>
