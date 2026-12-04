@@ -130,10 +130,18 @@ function App(){
   },[selectedProduct]);
 
   useEffect(()=>{
-    const updateHeader=()=>setHeaderScrolled(window.scrollY>Math.max(48,window.innerHeight-80));
+    const updateHeader=()=>{
+      const hero=document.querySelector(".hero");
+      const heroHeight=hero?hero.offsetHeight:window.innerHeight;
+      setHeaderScrolled(window.scrollY>Math.max(48,heroHeight-80));
+    };
     updateHeader();
     window.addEventListener("scroll",updateHeader,{passive:true});
-    return ()=>window.removeEventListener("scroll",updateHeader);
+    window.addEventListener("resize",updateHeader);
+    return ()=>{
+      window.removeEventListener("scroll",updateHeader);
+      window.removeEventListener("resize",updateHeader);
+    };
   },[]);
 
   function toggleHeroSound(){
