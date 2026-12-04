@@ -116,6 +116,7 @@ function App(){
   const [selectedProduct,setSelectedProduct]=useState(null);
   const [soundOn,setSoundOn]=useState(false);
   const [headerScrolled,setHeaderScrolled]=useState(false);
+  const [mobileVideo,setMobileVideo]=useState(()=>window.matchMedia("(max-width: 950px)").matches);
   const heroVideo=useRef(null);
   const heroAudio=useRef(null);
   const productDialog=useRef(null);
@@ -142,6 +143,12 @@ function App(){
       window.removeEventListener("scroll",updateHeader);
       window.removeEventListener("resize",updateHeader);
     };
+  },[]);
+
+  useEffect(()=>{
+    const updateVideoSource=()=>setMobileVideo(window.matchMedia("(max-width: 950px)").matches);
+    window.addEventListener("resize",updateVideoSource);
+    return ()=>window.removeEventListener("resize",updateVideoSource);
   },[]);
 
   function toggleHeroSound(){
@@ -224,8 +231,7 @@ function App(){
 
     <main>
       <section className="hero" id="home">
-        <video className="hero-video" ref={heroVideo} muted autoPlay loop playsInline preload="metadata">
-          <source src="vidio/BALAJI%20751%20changes%20115%20to%20120.mp4" type="video/mp4"/>
+        <video className="hero-video" key={mobileVideo?"mobile":"desktop"} ref={heroVideo} src={mobileVideo?"vidio/BALAJI-751-mobile.mp4":"vidio/BALAJI%20751%20changes%20115%20to%20120.mp4"} muted autoPlay loop playsInline preload="metadata">
           Your browser does not support the video element.
         </video>
         <audio className="hero-audio" ref={heroAudio} src="vidio/hero-audio.mp3" preload="auto" loop aria-hidden="true"/>
