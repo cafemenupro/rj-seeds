@@ -115,8 +115,8 @@ function App(){
   const [toast,setToast]=useState("");
   const [selectedProduct,setSelectedProduct]=useState(null);
   const [soundOn,setSoundOn]=useState(false);
+  const [headerScrolled,setHeaderScrolled]=useState(false);
   const heroVideo=useRef(null);
-  const heroVideoFill=useRef(null);
   const heroAudio=useRef(null);
   const productDialog=useRef(null);
   const t=translations[lang];
@@ -129,12 +129,12 @@ function App(){
     else if(selectedProduct===null&&dialog.open)dialog.close();
   },[selectedProduct]);
 
-  function syncHeroVideoFill(){
-    const video=heroVideo.current;
-    const fill=heroVideoFill.current;
-    if(!video||!fill||video.readyState<1||fill.readyState<1)return;
-    if(Math.abs(video.currentTime-fill.currentTime)>.2)fill.currentTime=video.currentTime;
-  }
+  useEffect(()=>{
+    const updateHeader=()=>setHeaderScrolled(window.scrollY>Math.max(48,window.innerHeight-80));
+    updateHeader();
+    window.addEventListener("scroll",updateHeader,{passive:true});
+    return ()=>window.removeEventListener("scroll",updateHeader);
+  },[]);
 
   function toggleHeroSound(){
     const video=heroVideo.current;
@@ -203,7 +203,7 @@ function App(){
   }
   return <React.Fragment>
     <div className="topline"><div className="container"><strong>{t.top}</strong><a href={"https://wa.me/"+WA_NUMBER} target="_blank" rel="noopener noreferrer">ENQUIRIES: WHATSAPP 70308 98000</a></div></div>
-    <header><div className="container nav">
+    <header className={headerScrolled?"is-scrolled":""}><div className="container nav">
       <a className="brand nav-brand" href="#home" aria-label="RJ BIO SEEDS home"><img className="brand-logo" src="assets/rj-bio-seeds-logo.png" alt="RJ BIO SEEDS"/></a>
       <nav className={"navlinks "+(menu?"show":"")}>
         <a href="#products" onClick={()=>setMenu(false)}>{t.navProducts}</a><a href="#why" onClick={()=>setMenu(false)}>{t.navWhy}</a><a href="#register" onClick={()=>setMenu(false)}>{t.navRegister}</a><a href="#contact" onClick={()=>setMenu(false)}>{t.navContact}</a>
@@ -216,10 +216,7 @@ function App(){
 
     <main>
       <section className="hero" id="home">
-        <video className="hero-video-fill" ref={heroVideoFill} muted autoPlay loop playsInline preload="metadata" aria-hidden="true" onLoadedMetadata={syncHeroVideoFill}>
-          <source src="vidio/hero-side-fill.mp4" type="video/mp4"/>
-        </video>
-        <video className="hero-video" ref={heroVideo} muted autoPlay loop playsInline preload="metadata" onLoadedMetadata={syncHeroVideoFill} onPlay={syncHeroVideoFill} onTimeUpdate={syncHeroVideoFill}>
+        <video className="hero-video" ref={heroVideo} muted autoPlay loop playsInline preload="metadata">
           <source src="vidio/BALAJI%20751%20changes%20115%20to%20120.mp4" type="video/mp4"/>
           Your browser does not support the video element.
         </video>
