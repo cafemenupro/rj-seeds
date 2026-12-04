@@ -24,6 +24,7 @@ The chatbot API key is read by the backend and is never sent to the browser. Do 
 
 ## What works in this frontend
 - Responsive home page and navigation.
+- The hero video keeps its full 16:9 frame on desktop, tablet and mobile.
 - English, Hindi and Marathi interface switching.
 - Farmer/customer enquiry form.
 - Form prepares a WhatsApp message and opens `wa.me`; the user must press Send.
