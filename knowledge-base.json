@@ -1,0 +1,38 @@
+{
+  "company": "RJ BIO SEEDS",
+  "supportedLanguages": [
+    "English",
+    "Hindi",
+    "Marathi"
+  ],
+  "websiteProductLabels": [
+    "Vaidehi",
+    "RJ Aman Gold",
+    "Raghav",
+    "Mithila",
+    "Kasturi",
+    "Kanchan",
+    "Dhanraaj",
+    "Balwan",
+    "Arjun",
+    "Amrut Gold"
+  ],
+  "websiteProductPackSizes": [
+    { "product": "Vaidehi", "packSize": "3 kg" },
+    { "product": "RJ Aman Gold", "packSize": "3 kg" },
+    { "product": "RJ Aman Gold", "packSize": "6 kg" },
+    { "product": "Raghav", "packSize": "3 kg" },
+    { "product": "Mithila", "packSize": "3 kg" },
+    { "product": "Kasturi", "packSize": "3 kg" },
+    { "product": "Kanchan", "packSize": "3 kg" },
+    { "product": "Dhanraaj", "packSize": "3 kg" },
+    { "product": "Balwan", "packSize": "3 kg" },
+    { "product": "Arjun", "packSize": "3 kg" },
+    { "product": "Amrut Gold", "packSize": "3 kg" }
+  ],
+  "verificationNote": "The product labels and pack sizes above are transcribed from supplied website mockup filenames. Product specifications, prices, availability, suitability, and other claims have not been verified by the company.",
+  "verifiedProductSpecifications": [],
+  "verifiedPricesAndAvailability": [],
+  "verifiedDealerInformation": [],
+  "verifiedAgronomyGuidance": []
+}
