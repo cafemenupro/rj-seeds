@@ -10,6 +10,12 @@ A responsive React frontend using React 18 via CDN and Babel, with a small Node.
 
 The chatbot API key is read by the backend and is never sent to the browser. Do not publish or share the `.env` file. Opening `index.html` with Live Server will not run the AI API. If an API key has been shared in chat or exposed publicly, revoke it and use a newly generated key.
 
+## Deploy to Vercel
+1. Import the GitHub repository into Vercel with this project folder as the project root.
+2. Keep the framework preset as Other and leave the build command empty; Vercel serves the static site and deploys `api/chat.js` as the chat function.
+3. Optionally add `OPENAI_API_KEY` and `OPENAI_MODEL` in the Vercel project's Environment Variables, then redeploy. Without an API key, the assistant uses its built-in local replies.
+4. Do not add `.env` to the deployment or commit it to Git.
+
 ## Important setup before publishing
 1. Confirm the WhatsApp number currently configured in `app.js` before publishing.
 2. The Products section uses the supplied pouch artwork in the `Mokups` folder; verify product names and pack sizes with RJ BIO SEEDS before publishing.

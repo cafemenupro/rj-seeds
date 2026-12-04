@@ -45,7 +45,9 @@ function sendJson(response, status, data) {
 }
 
 function isRateLimited(request) {
-  const address = request.socket.remoteAddress || "unknown";
+  const forwardedFor = request.headers && request.headers["x-forwarded-for"];
+  const address = (typeof forwardedFor === "string" && forwardedFor.split(",")[0].trim()) ||
+    (request.socket && request.socket.remoteAddress) || "unknown";
   const now = Date.now();
   const record = chatRequestCounts.get(address);
   if (!record || now - record.startedAt >= RATE_LIMIT_WINDOW_MS) {
@@ -58,6 +60,31 @@ function isRateLimited(request) {
 }
 
 function readJson(request) {
+  if (request.body !== undefined) {
+    const body = request.body;
+    const text = typeof body === "string"
+      ? body
+      : Buffer.isBuffer(body)
+        ? body.toString("utf8")
+        : null;
+
+    if (text === null) {
+      if (Buffer.byteLength(JSON.stringify(body)) > MAX_BODY_BYTES) {
+        return Promise.reject(new Error("Request is too large."));
+      }
+      return Promise.resolve(body);
+    }
+
+    if (Buffer.byteLength(text) > MAX_BODY_BYTES) {
+      return Promise.reject(new Error("Request is too large."));
+    }
+    try {
+      return Promise.resolve(JSON.parse(text));
+    } catch {
+      return Promise.reject(new Error("Request body must be valid JSON."));
+    }
+  }
+
   return new Promise((resolve, reject) => {
     let body = "";
     let size = 0;
@@ -328,7 +355,7 @@ function serveFile(request, response, pathname) {
 loadLocalEnv();
 const MODEL = process.env.OPENAI_MODEL || "gpt-4o-mini";
 const port = Number(process.env.PORT) || 3000;
-const server = http.createServer((request, response) => {
+function handleRequest(request, response) {
   let pathname;
   try {
     pathname = new URL(request.url, "http://localhost").pathname;
@@ -357,8 +384,12 @@ const server = http.createServer((request, response) => {
     return;
   }
   serveFile(request, response, pathname);
-});
+}
 
-server.listen(port, () => {
-  console.log(`RJ BIO SEEDS website and assistant listening at http://localhost:${port}`);
-});
+if (require.main === module) {
+  http.createServer(handleRequest).listen(port, () => {
+    console.log(`RJ BIO SEEDS website and assistant listening at http://localhost:${port}`);
+  });
+}
+
+module.exports = handleRequest;
