@@ -1,0 +1,690 @@
+[
+  {
+    "name": "Vaidehi (3 kg)",
+    "category": "Paddy seeds",
+    "collection": "featured",
+    "collectionLabel": "Featured Range",
+    "image": "Mokups/Vaidehi - Pouch Design - 3 kg.webp",
+    "thumbnail": "Mokups/Vaidehi - Pouch Design - 3 kg-480.webp"
+  },
+  {
+    "name": "RJ Aman Gold (3 kg)",
+    "category": "Paddy seeds",
+    "collection": "featured",
+    "collectionLabel": "Featured Range",
+    "image": "Mokups/RJ Aman Gold - Pouch Design - 3 kg.webp",
+    "thumbnail": "Mokups/RJ Aman Gold - Pouch Design - 3 kg-480.webp"
+  },
+  {
+    "name": "RJ Aman Gold (6 kg)",
+    "category": "Paddy seeds",
+    "collection": "featured",
+    "collectionLabel": "Featured Range",
+    "image": "Mokups/RJ Aman Gold - Pouch Design - 6 kg.webp",
+    "thumbnail": "Mokups/RJ Aman Gold - Pouch Design - 6 kg-480.webp"
+  },
+  {
+    "name": "Raghav (3 kg)",
+    "category": "Paddy seeds",
+    "collection": "featured",
+    "collectionLabel": "Featured Range",
+    "image": "Mokups/Raghav - Pouch Design - 3 kg.webp",
+    "thumbnail": "Mokups/Raghav - Pouch Design - 3 kg-480.webp"
+  },
+  {
+    "name": "Mithila (3 kg)",
+    "category": "Paddy seeds",
+    "collection": "featured",
+    "collectionLabel": "Featured Range",
+    "image": "Mokups/Mithila- Pouch Design - 3 kg.webp",
+    "thumbnail": "Mokups/Mithila- Pouch Design - 3 kg-480.webp"
+  },
+  {
+    "name": "Kasturi (3 kg)",
+    "category": "Paddy seeds",
+    "collection": "featured",
+    "collectionLabel": "Featured Range",
+    "image": "Mokups/Kasturi- Pouch Design - 3 kg.webp",
+    "thumbnail": "Mokups/Kasturi- Pouch Design - 3 kg-480.webp"
+  },
+  {
+    "name": "Kanchan (3 kg)",
+    "category": "Paddy seeds",
+    "collection": "featured",
+    "collectionLabel": "Featured Range",
+    "image": "Mokups/Kanchan - Pouch Design - 3 kg.webp",
+    "thumbnail": "Mokups/Kanchan - Pouch Design - 3 kg-480.webp"
+  },
+  {
+    "name": "Dhanraaj (3 kg)",
+    "category": "Paddy seeds",
+    "collection": "featured",
+    "collectionLabel": "Featured Range",
+    "image": "Mokups/Dhanraaj - Pouch Design - 3 kg.webp",
+    "thumbnail": "Mokups/Dhanraaj - Pouch Design - 3 kg-480.webp"
+  },
+  {
+    "name": "Balwan (3 kg)",
+    "category": "Paddy seeds",
+    "collection": "featured",
+    "collectionLabel": "Featured Range",
+    "image": "Mokups/Balwan- Pouch Design - 3 kg.webp",
+    "thumbnail": "Mokups/Balwan- Pouch Design - 3 kg-480.webp"
+  },
+  {
+    "name": "Arjun (3 kg)",
+    "category": "Paddy seeds",
+    "collection": "featured",
+    "collectionLabel": "Featured Range",
+    "image": "Mokups/Arjun - Pouch Design - 3 kg.webp",
+    "thumbnail": "Mokups/Arjun - Pouch Design - 3 kg-480.webp"
+  },
+  {
+    "name": "Amrut Gold (3 kg)",
+    "category": "Paddy seeds",
+    "collection": "featured",
+    "collectionLabel": "Featured Range",
+    "image": "Mokups/Amrut Gold - Pouch Design - 3 kg.webp",
+    "thumbnail": "Mokups/Amrut Gold - Pouch Design - 3 kg-480.webp"
+  },
+  {
+    "name": "RJ-786 Packaging Preview",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-001.webp",
+    "thumbnail": "assets/old-products/archive-001-480.webp"
+  },
+  {
+    "name": "Classic Packaging Preview",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-002.webp",
+    "thumbnail": "assets/old-products/archive-002-480.webp"
+  },
+  {
+    "name": "Amrut Bhog",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-003.webp",
+    "thumbnail": "assets/old-products/archive-003-480.webp"
+  },
+  {
+    "name": "Amrutbhog",
+    "category": "AMRUTBHOG",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-004.webp",
+    "thumbnail": "assets/old-products/archive-004-480.webp"
+  },
+  {
+    "name": "Anushri Gold - Anushri",
+    "category": "ANUSHRI GOLD",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-005.webp",
+    "thumbnail": "assets/old-products/archive-005-480.webp"
+  },
+  {
+    "name": "Anushri Gold - Bag",
+    "category": "ANUSHRI GOLD",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-006.webp",
+    "thumbnail": "assets/old-products/archive-006-480.webp"
+  },
+  {
+    "name": "Archana",
+    "category": "ARCHANA",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-007.webp",
+    "thumbnail": "assets/old-products/archive-007-480.webp"
+  },
+  {
+    "name": "Asha",
+    "category": "ASHA",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-008.webp",
+    "thumbnail": "assets/old-products/archive-008-480.webp"
+  },
+  {
+    "name": "Avni - Avani",
+    "category": "AVNI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-009.webp",
+    "thumbnail": "assets/old-products/archive-009-480.webp"
+  },
+  {
+    "name": "Avni",
+    "category": "AVNI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-010.webp",
+    "thumbnail": "assets/old-products/archive-010-480.webp"
+  },
+  {
+    "name": "Balaji 751",
+    "category": "BALAJI 751",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-011.webp",
+    "thumbnail": "assets/old-products/archive-011-480.webp"
+  },
+  {
+    "name": "Barkha - RJOH-003 Okra",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-012.webp",
+    "thumbnail": "assets/old-products/archive-012-480.webp"
+  },
+  {
+    "name": "Black Thunder",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-013.webp",
+    "thumbnail": "assets/old-products/archive-013-480.webp"
+  },
+  {
+    "name": "Box",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-014.webp",
+    "thumbnail": "assets/old-products/archive-014-480.webp"
+  },
+  {
+    "name": "Bulbul",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-015.webp",
+    "thumbnail": "assets/old-products/archive-015-480.webp"
+  },
+  {
+    "name": "Chamundi",
+    "category": "CHAMUNDI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-016.webp",
+    "thumbnail": "assets/old-products/archive-016-480.webp"
+  },
+  {
+    "name": "Chetak-115",
+    "category": "CHETAK-115",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-017.webp",
+    "thumbnail": "assets/old-products/archive-017-480.webp"
+  },
+  {
+    "name": "Chulbul",
+    "category": "CHULBUL",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-018.webp",
+    "thumbnail": "assets/old-products/archive-018-480.webp"
+  },
+  {
+    "name": "Deepak Gold",
+    "category": "DEEPAK GOLD",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-019.webp",
+    "thumbnail": "assets/old-products/archive-019-480.webp"
+  },
+  {
+    "name": "Devaki",
+    "category": "Devaki",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-020.webp",
+    "thumbnail": "assets/old-products/archive-020-480.webp"
+  },
+  {
+    "name": "Devki",
+    "category": "DEVKI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-021.webp",
+    "thumbnail": "assets/old-products/archive-021-480.webp"
+  },
+  {
+    "name": "Erica",
+    "category": "ERICA",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-022.webp",
+    "thumbnail": "assets/old-products/archive-022-480.webp"
+  },
+  {
+    "name": "Ferrino",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-023.webp",
+    "thumbnail": "assets/old-products/archive-023-480.webp"
+  },
+  {
+    "name": "Fi",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-024.webp",
+    "thumbnail": "assets/old-products/archive-024-480.webp"
+  },
+  {
+    "name": "Gulmohara",
+    "category": "GULMOHARA",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-025.webp",
+    "thumbnail": "assets/old-products/archive-025-480.webp"
+  },
+  {
+    "name": "Indrayani",
+    "category": "INDRAYANI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-026.webp",
+    "thumbnail": "assets/old-products/archive-026-480.webp"
+  },
+  {
+    "name": "Janki 1010",
+    "category": "JANKI 1010",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-027.webp",
+    "thumbnail": "assets/old-products/archive-027-480.webp"
+  },
+  {
+    "name": "Jaya",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-028.webp",
+    "thumbnail": "assets/old-products/archive-028-480.webp"
+  },
+  {
+    "name": "Jyoti",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-029.webp",
+    "thumbnail": "assets/old-products/archive-029-480.webp"
+  },
+  {
+    "name": "Kasturi",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-030.webp",
+    "thumbnail": "assets/old-products/archive-030-480.webp"
+  },
+  {
+    "name": "Kavya",
+    "category": "KAVYA",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-031.webp",
+    "thumbnail": "assets/old-products/archive-031-480.webp"
+  },
+  {
+    "name": "KDS-753",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-032.webp",
+    "thumbnail": "assets/old-products/archive-032-480.webp"
+  },
+  {
+    "name": "KDS-992",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-033.webp",
+    "thumbnail": "assets/old-products/archive-033-480.webp"
+  },
+  {
+    "name": "Koma",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-034.webp",
+    "thumbnail": "assets/old-products/archive-034-480.webp"
+  },
+  {
+    "name": "Madhumati",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-035.webp",
+    "thumbnail": "assets/old-products/archive-035-480.webp"
+  },
+  {
+    "name": "Maruti 105",
+    "category": "MARUTI 105",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-036.webp",
+    "thumbnail": "assets/old-products/archive-036-480.webp"
+  },
+  {
+    "name": "Maruti 115 - New",
+    "category": "MARUTI 115",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-037.webp",
+    "thumbnail": "assets/old-products/archive-037-480.webp"
+  },
+  {
+    "name": "Maruti 115 - Old",
+    "category": "MARUTI 115",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-038.webp",
+    "thumbnail": "assets/old-products/archive-038-480.webp"
+  },
+  {
+    "name": "Maruti 135",
+    "category": "MARUTI 135",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-039.webp",
+    "thumbnail": "assets/old-products/archive-039-480.webp"
+  },
+  {
+    "name": "Mohan",
+    "category": "MOHAN",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-040.webp",
+    "thumbnail": "assets/old-products/archive-040-480.webp"
+  },
+  {
+    "name": "Mrudul",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-041.webp",
+    "thumbnail": "assets/old-products/archive-041-480.webp"
+  },
+  {
+    "name": "Nandni",
+    "category": "NANDNI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-042.webp",
+    "thumbnail": "assets/old-products/archive-042-480.webp"
+  },
+  {
+    "name": "Rajeshwari",
+    "category": "RAJESHWARI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-043.webp",
+    "thumbnail": "assets/old-products/archive-043-480.webp"
+  },
+  {
+    "name": "Rajshri",
+    "category": "RAJSHRI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-044.webp",
+    "thumbnail": "assets/old-products/archive-044-480.webp"
+  },
+  {
+    "name": "Ratna",
+    "category": "RATNA",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-045.webp",
+    "thumbnail": "assets/old-products/archive-045-480.webp"
+  },
+  {
+    "name": "Revti - Revati",
+    "category": "REVTI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-046.webp",
+    "thumbnail": "assets/old-products/archive-046-480.webp"
+  },
+  {
+    "name": "Revti",
+    "category": "REVTI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-047.webp",
+    "thumbnail": "assets/old-products/archive-047-480.webp"
+  },
+  {
+    "name": "RJ 100",
+    "category": "RJ 100",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-048.webp",
+    "thumbnail": "assets/old-products/archive-048-480.webp"
+  },
+  {
+    "name": "RJ 100 - RJ 1100",
+    "category": "RJ 100",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-049.webp",
+    "thumbnail": "assets/old-products/archive-049-480.webp"
+  },
+  {
+    "name": "RJ 1010",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-050.webp",
+    "thumbnail": "assets/old-products/archive-050-480.webp"
+  },
+  {
+    "name": "RJ 2020",
+    "category": "RJ 2020",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-051.webp",
+    "thumbnail": "assets/old-products/archive-051-480.webp"
+  },
+  {
+    "name": "RJ 2X1",
+    "category": "RJ 2X1",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-052.webp",
+    "thumbnail": "assets/old-products/archive-052-480.webp"
+  },
+  {
+    "name": "RJ 33",
+    "category": "RJ 33",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-053.webp",
+    "thumbnail": "assets/old-products/archive-053-480.webp"
+  },
+  {
+    "name": "RJ 55",
+    "category": "RJ 55",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-054.webp",
+    "thumbnail": "assets/old-products/archive-054-480.webp"
+  },
+  {
+    "name": "RJ 555",
+    "category": "RJ 555",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-055.webp",
+    "thumbnail": "assets/old-products/archive-055-480.webp"
+  },
+  {
+    "name": "RJ 95",
+    "category": "RJ 95",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-056.webp",
+    "thumbnail": "assets/old-products/archive-056-480.webp"
+  },
+  {
+    "name": "RJ Basmati",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-057.webp",
+    "thumbnail": "assets/old-products/archive-057-480.webp"
+  },
+  {
+    "name": "RJ Super",
+    "category": "RJ SUPER",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-058.webp",
+    "thumbnail": "assets/old-products/archive-058-480.webp"
+  },
+  {
+    "name": "RJ-01 Okra",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-059.webp",
+    "thumbnail": "assets/old-products/archive-059-480.webp"
+  },
+  {
+    "name": "RJ-100",
+    "category": "RJ-100",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-060.webp",
+    "thumbnail": "assets/old-products/archive-060-480.webp"
+  },
+  {
+    "name": "RJ-11 Okra",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-061.webp",
+    "thumbnail": "assets/old-products/archive-061-480.webp"
+  },
+  {
+    "name": "RJ-Bb-11",
+    "category": "RJ-BB-11",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-062.webp",
+    "thumbnail": "assets/old-products/archive-062-480.webp"
+  },
+  {
+    "name": "Rjok",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-063.webp",
+    "thumbnail": "assets/old-products/archive-063-480.webp"
+  },
+  {
+    "name": "Sheena",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-064.webp",
+    "thumbnail": "assets/old-products/archive-064-480.webp"
+  },
+  {
+    "name": "Shradha",
+    "category": "SHRADHA",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-065.webp",
+    "thumbnail": "assets/old-products/archive-065-480.webp"
+  },
+  {
+    "name": "Shrivalli",
+    "category": "SHRIVALLI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-066.webp",
+    "thumbnail": "assets/old-products/archive-066-480.webp"
+  },
+  {
+    "name": "Soyabean JS 93-05",
+    "category": "SOYABEAN JS 93-05",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-067.webp",
+    "thumbnail": "assets/old-products/archive-067-480.webp"
+  },
+  {
+    "name": "Soyabean JS-335",
+    "category": "SOYABEAN JS-335",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-068.webp",
+    "thumbnail": "assets/old-products/archive-068-480.webp"
+  },
+  {
+    "name": "Soyabean KDS 726",
+    "category": "SOYABEAN KDS 726",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-069.webp",
+    "thumbnail": "assets/old-products/archive-069-480.webp"
+  },
+  {
+    "name": "Sumati",
+    "category": "SUMATI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-070.webp",
+    "thumbnail": "assets/old-products/archive-070-480.webp"
+  },
+  {
+    "name": "Swarnamukhi",
+    "category": "SWARNAMUKHI",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-071.webp",
+    "thumbnail": "assets/old-products/archive-071-480.webp"
+  },
+  {
+    "name": "Untitled-1",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-072.webp",
+    "thumbnail": "assets/old-products/archive-072-480.webp"
+  },
+  {
+    "name": "Untitled-1",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-073.webp",
+    "thumbnail": "assets/old-products/archive-073-480.webp"
+  },
+  {
+    "name": "Yuvraj",
+    "category": "YUVRAJ",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-074.webp",
+    "thumbnail": "assets/old-products/archive-074-480.webp"
+  },
+  {
+    "name": "मुग्धा",
+    "category": "Archive designs",
+    "collection": "archive",
+    "collectionLabel": "Old Mockup Archive",
+    "image": "assets/old-products/archive-075.webp",
+    "thumbnail": "assets/old-products/archive-075-480.webp"
+  }
+]

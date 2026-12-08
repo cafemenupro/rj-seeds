@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#123d2b" />
+  <meta name="description" content="Explore RJ BIO SEEDS featured products and archived seed-pack previews for the 2027 collection." />
+  <title>RJ BIO SEEDS | 2027 Seed Collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="products-page.css" />
+  <script defer src="products-page.js"></script>
+</head>
+<body class="catalog-page">
+  <header class="catalog-header">
+    <div class="catalog-header-inner">
+      <a class="catalog-brand" href="index.html" aria-label="RJ BIO SEEDS home">
+        <img src="assets/rj-bio-seeds-logo.webp" alt="RJ BIO SEEDS" width="72" height="72" />
+        <span>RJ BIO SEEDS<small>GROWING TRUST</small></span>
+      </a>
+      <a class="catalog-back" href="index.html">← Back to Home</a>
+    </div>
+  </header>
+  <main>
+    <section class="catalog-hero">
+      <picture class="catalog-hero-media">
+        <source media="(max-width: 620px)" srcset="assets/catalog-drone-768.webp" type="image/webp" />
+        <img src="assets/catalog-drone.webp" alt="Agricultural drone flying above green fields at sunset" width="1152" height="768" fetchpriority="high" decoding="async" />
+      </picture>
+      <div class="catalog-hero-shade" aria-hidden="true"></div>
+      <div class="catalog-hero-copy">
+        <p class="catalog-eyebrow">RJ BIO SEEDS • NEXT SEASON</p>
+        <h1>Better seeds for a brighter tomorrow.</h1>
+        <p class="catalog-intro">Our upgraded 2027 seed collection is launching soon. Explore featured products and archived package previews while the new range is being prepared.</p>
+        <a class="catalog-primary-link" href="#catalog">Explore product previews <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="launch-stamp" aria-label="2027 upgraded collection launching soon">
+        <span>2027</span>
+        <strong>UPGRADED<br />COLLECTION</strong>
+        <small>LAUNCHING SOON</small>
+      </div>
+    </section>
+    <section class="catalog-section" id="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-section-heading">
+        <div>
+          <p class="catalog-eyebrow">EXPLORE THE RANGE</p>
+          <h2 id="catalog-title">Seed product previews</h2>
+          <p class="catalog-note">Archived package artwork is for preview only. Please confirm current varieties, specifications and availability with RJ BIO SEEDS.</p>
+        </div>
+        <p class="catalog-count" id="catalog-count" role="status">Loading products…</p>
+      </div>
+      <div class="catalog-controls">
+        <label class="sr-only" for="catalog-search">Search products</label>
+        <input id="catalog-search" type="search" placeholder="Search a product or variety" autocomplete="off" />
+        <label class="sr-only" for="catalog-filter">Filter product collection</label>
+        <select id="catalog-filter">
+          <option value="">All collections</option>
+          <option value="featured">Featured products</option>
+          <option value="archive">Old mockup archive</option>
+        </select>
+      </div>
+      <div class="catalog-grid" id="catalog-grid" aria-live="polite"></div>
+      <p class="catalog-empty" id="catalog-empty" hidden>No products match your search.</p>
+      <p class="catalog-error" id="catalog-error" hidden>Product previews could not be loaded. Please refresh the page.</p>
+    </section>
+  </main>
+  <footer class="catalog-footer">
+    <a class="catalog-back" href="index.html">← Back to Home</a>
+    <p>RJ BIO SEEDS • Growing Trust, Harvesting Tomorrow</p>
+  </footer>
+</body>
+</html>
