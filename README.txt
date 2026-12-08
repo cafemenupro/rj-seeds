@@ -12,7 +12,7 @@ A responsive React frontend bundled with esbuild, with a small Node.js backend f
 The chatbot API key is read by the backend and is never sent to the browser. Do not publish or share the `.env` file. Opening `index.html` with Live Server will not run the AI API. If an API key has been shared in chat or exposed publicly, revoke it and use a newly generated key.
 
 ## Important setup before publishing
-1. Confirm the WhatsApp number currently configured in `app.js` before publishing.
+1. Confirm the WhatsApp number currently configured in `app.jsx` before publishing.
 2. The Products section uses the supplied pouch artwork in the `Mokups` folder and lists product features transcribed from the supplied portfolio poster. Verify product names, pack sizes and all poster-listed specifications with RJ BIO SEEDS before publishing.
 3. Verify company information with RJ BIO SEEDS.
 4. Update the website title, description, phone/contact details and footer.

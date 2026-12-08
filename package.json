@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "esbuild app.js --bundle --minify --loader:.js=jsx --target=es2018 --outfile=app.bundle.js",
+    "build": "esbuild app.jsx --bundle --minify --loader:.js=jsx --target=es2018 --outfile=app.bundle.js",
     "start": "node server.js"
   },
   "dependencies": {
